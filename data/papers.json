@@ -2930,7 +2930,7 @@
       "dataset"
     ],
     "url": "https://www.sciencedirect.com/science/article/pii/S2352340925009369",
-    "abstract": null,
+    "abstract": "This paper presents KuSarcasm, a Kurdish Sorani dataset developed for the automatic detection of sarcasm expressions. KuSarcasm represents a carefully constructed resource designed to address the challenges of sarcasm identification in Sorani Kurdish, a linguistically rich but low-resource language with limited Natural Language Processing (NLP) resources. The dataset was compiled through a multi-stage process of data collection and annotation, guided by linguistic expertise and methodology. Source material was drawn from culturally significant repositories, including Kurdish proverbs, poetry, idiom collections, literary magazines such as Sekhurma, digital publications, and web archives. Extensive consultations with Kurdish linguists, editors, and researchers ensured robust annotation guidelines and cultural authenticity. Data collection relied primarily on manual efforts, complemented by Optical Character Recognition (OCR) for printed texts, web scraping, structured documentation, and filtering-based extraction, resulting in 16,833 entries. The dataset underwent comprehensive preprocessing, including deduplication, normalization, and noise removal. Automatic labelling was conducted using a locally tuned hybrid approach involving multilingual sentiment classification through Multilingual-Bidirectional Encoder Representations for Transformers (mBERT) and semantic similarity scoring through Sentence-Bidirectional Encoder Representations for Transformers (SBERT). A rule-based framework with over 100 predefined linguistic patterns further distinguished sarcastic from non-sarcastic texts based on emotional polarity and semantic proximity. Every entry is further annotated with metadata like source, matched rule, and sentiment category. Considering its scale, cultural depth, and methodological rigor, KuSarcasm provides a significant benchmark for low-resource language research, sentiment analysis, and computational linguistics while establishing a strong foundation for deep learning model development.",
     "links": {
       "paper": "https://www.sciencedirect.com/science/article/pii/S2352340925009369",
       "doi": "https://doi.org/10.1016/j.dib.2025.112215"
@@ -3024,7 +3024,7 @@
       "dataset"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/10888370/",
-    "abstract": null,
+    "abstract": "Grapheme-to-phoneme (G2P) conversion is critical in speech processing, particularly for applications like speech synthesis. G2P systems must possess linguistic understanding and contextual awareness of languages with homograph words and context-dependent phonemes. Large language models (LLMs) have recently demonstrated significant potential in various language tasks, suggesting that their phonetic knowledge could be leveraged for G2P. In this paper, we evaluate the performance of LLMs in G2P conversion and introduce prompting and post-processing methods that enhance LLM outputs without additional training or labeled data. We also present a benchmarking dataset designed to assess G2P performance on sentence-level phonetic challenges of the Persian language. Our results show that by applying the proposed methods, LLMs can outperform traditional G2P tools, even in an underrepresented language like Persian, highlighting the potential of developing LLM-aided G2P systems.",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/10888370/",
       "doi": "https://doi.org/10.1109/ICASSP49660.2025.10888370"
@@ -4480,7 +4480,7 @@
       "corpus"
     ],
     "url": "https://www.sciencedirect.com/science/article/pii/S2352340924009296",
-    "abstract": null,
+    "abstract": "Sentiment analysis is an essential task that involves the extraction, identification, characterization, and classification of textual data to understand and categorize the attitudes and opinions expressed by individuals. While other languages have extensive datasets in this field, the number of sentiment analysis datasets in the Kurdish language is extremely limited, highlighting the necessity to build datasets for the language to advance its development. This paper presents a Twitter dataset comprising 24,668 tweets from the initial sample of 30,009 texts. Human annotators labelled the tweets based on subjectivity, sentiment, offensiveness, and target. After the initial annotation, an independent reviewer examined all labelled data to ensure the construction of a robust dataset. The cleaned dataset includes 8772 subjective tweets and 15,896 non-subjective tweets. Regarding sentiment, 12,938 were classified as negative, 3189 as neutral, and 8541 as positive. Moreover, 22,436 were non-offensive tweets, while 2232 were offensive. Additionally, the dataset distinguishes between targeted and non-targeted tweets, with 22,436 tweets not aimed at specific individuals or entities, and 2232 tweets directed towards particular targets. This dataset serves as an essential resource for scholars in the field to build state-of-the-art models for the Kurdish language.",
     "links": {
       "paper": "https://www.sciencedirect.com/science/article/pii/S2352340924009296",
       "doi": "https://doi.org/10.1016/j.dib.2024.110967"
@@ -4572,7 +4572,7 @@
       "method"
     ],
     "url": "https://www.sciencedirect.com/science/article/pii/S0957417423021504",
-    "abstract": null,
+    "abstract": "In recent years, significant progress has been made in automatic lip reading. But these methods require large-scale datasets that do not exist for many low-resource languages. In this paper, we have presented a new multipurpose audio-visual dataset for Persian. This dataset consists of almost 220 hours of videos with 1760 corresponding speakers. In addition to lip reading, the dataset is suitable for automatic speech recognition, audio-visual speech recognition, and speaker recognition. Also, it is the first large-scale lip reading dataset in Persian. A baseline method was provided for each mentioned task. In addition, we have proposed a technique to detect visemes (a visual equivalent of a phoneme) in Persian. The visemes obtained by this method increase the accuracy of the lip reading task by 7% relatively compared to the previously proposed visemes, which can be applied to other languages as well.",
     "links": {
       "paper": "https://www.sciencedirect.com/science/article/pii/S0957417423021504"
     },
@@ -5177,7 +5177,7 @@
       "dataset"
     ],
     "url": "https://www.researchgate.net/profile/Nasim-Tohidi/publication/381664049_Designing_a_Semi-Intelligent_Crawler_for_Creating_a_Persian_Question_Answering_Corpus_Called_Popfa/links/6679ecff8408575b8386a828/Designing-a-Semi-Intelligent-Crawler-for-Creating-a-Persian-Question-Answering-Corpus-Called-Popfa.pdf",
-    "abstract": null,
+    "abstract": "Question answering in natural language processing is an interesting field for researchers to examine their ability in solving the tough Alan Turing test. Everyday computer scientists are trying hard to develop and promote question answering systems in various natural languages, especially English. However, in Persian, it is not easy to advance these systems. The main problem is related to low resources and not enough corpora in this language. Thus, in this paper, a Persian question answering text corpus is created, which covers a wide range of religious, midwifery, and issues related to youth marriage topics and question types commonly encountered in Persian language usage. In this regard, the most important challenge was introducing a method for data gathering in Persian as well as facilitating and expanding the data gathering process. Though, SIC (Semi-Intelligent Crawler) is proposed as a solution that can overcome the challenge and find a way to crawl the Persian websites, gather text and finally import it to a database. The outcome of this research is a corpus called Popfa, which stands for Porsesh Pasokh (question answering) in Farsi. This corpus contains more than 53,000 standard questions and answers. Besides, it has been evaluated with standard approaches. All the questions in Popfa are answered by specialists in two general topics: religious and medical questions. Therefore, researchers can now use this corpus for doing research on Persian question answering.",
     "links": {
       "paper": "https://www.researchgate.net/profile/Nasim-Tohidi/publication/381664049_Designing_a_Semi-Intelligent_Crawler_for_Creating_a_Persian_Question_Answering_Corpus_Called_Popfa/links/6679ecff8408575b8386a828/Designing-a-Semi-Intelligent-Crawler-for-Creating-a-Persian-Question-Answering-Corpus-Called-Popfa.pdf"
     },
@@ -6080,7 +6080,7 @@
       "dataset"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/10553090/",
-    "abstract": null,
+    "abstract": "In this paper, we present a Persian dataset designed specifically for the task of text information retrieval through the web. Unlike most available datasets, we",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/10553090/",
       "doi": "https://doi.org/10.1109/IWCIT62550.2024.10553090"
@@ -6337,7 +6337,7 @@
       "model"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/10570117/",
-    "abstract": null,
+    "abstract": "Social media plays a significant role in contemporary society and has become integral to daily life. This platform offers valuable insights for governments and",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/10570117/",
       "doi": "https://doi.org/10.1109/SCIoT62588.2024.10570117"
@@ -7581,7 +7581,7 @@
       "model"
     ],
     "url": "https://peerj.com/articles/cs-1617/",
-    "abstract": null,
+    "abstract": "Social media platforms have become inundated with offensive language. This issue must be addressed for the growth of online social networks (OSNs) and a healthy online environment. While significant research has been devoted to identifying toxic content in major languages like English, this remains an open area of research in the low-resource Pashto language. This study aims to develop an AI model for the automatic detection of offensive textual content in Pashto. To achieve this goal, we have developed a benchmark dataset called the Pashto Offensive Language Dataset (POLD), which comprises tweets collected from Twitter and manually classified into two categories: “offensive” and “not offensive”. To discriminate these two categories, we investigated the classic deep learning classifiers based on neural networks, including CNNs and RNNs, using static word embeddings: Word2Vec, fastText, and GloVe as features. Furthermore, we examined two transfer learning approaches. In the first approach, we fine-tuned the pre-trained multilingual language model, XLM-R, using the POLD dataset, whereas, in the second approach, we trained a monolingual BERT model for Pashto from scratch using a custom-developed text corpus. Pashto BERT was then fine-tuned similarly to XLM-R. The performance of all the deep learning and transformer learning models was evaluated using the POLD dataset. The experimental results demonstrate that our pre-trained Pashto BERT model outperforms the other models, achieving an F1-score of 94.34% and an accuracy of 94.77%.",
     "links": {
       "paper": "https://peerj.com/articles/cs-1617/"
     },
@@ -8251,7 +8251,7 @@
       "model"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/9780494/",
-    "abstract": null,
+    "abstract": "Attention-based models have proved their superiority on many NLP tasks, especially for English. Despite their great potential and importance of language models,",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/9780494/",
       "doi": "https://doi.org/10.1109/CSICC55295.2022.9780494"
@@ -8296,7 +8296,7 @@
       "dataset"
     ],
     "url": "https://pdfs.semanticscholar.org/6e22/af00923ca7c1a9825a0674f3acdcff7bff04.pdf",
-    "abstract": null,
+    "abstract": "Sentiment Analysis (SA) as a type of opinion mining and as a more general topic than polarity detection, is widely used for analyzing user's reviews or comments of online expressions, which is implemented using various techniques among which the Artificial Neural Network (ANN) is the most popular one. This paper addresses the development of an SA system for the Central Kurdish language (CKB) using deep learning. Increasing the efficiency and strengthening of the SA system relies on a robust language model. In addition, for creating and training a robust language model",
     "links": {
       "paper": "https://pdfs.semanticscholar.org/6e22/af00923ca7c1a9825a0674f3acdcff7bff04.pdf"
     },
@@ -8409,7 +8409,7 @@
       "dataset"
     ],
     "url": "https://journals.sagepub.com/doi/abs/10.1177/0165551520962781",
-    "abstract": null,
+    "abstract": "With the advent of deep neural models in natural language processing tasks, having a large amount of training data plays an essential role in achieving accurate models. Creating valid training data, however, is a challenging issue in many low-resource languages. This problem results in a significant difference between the accuracy of available natural language processing tools for low-resource languages compared with rich languages. To address this problem in the sentiment analysis task in the Persian language, we propose a cross-lingual deep learning framework to benefit from available training data of English. We deployed cross-lingual embedding to model sentiment analysis as a transfer learning model which transfers a model from a rich-resource language to low-resource ones. Our model is flexible to use any cross-lingual word embedding model and any deep architecture for text classification. Our experiments on English Amazon dataset and Persian Digikala dataset using two different embedding models and four different classification networks show the superiority of the proposed model compared with the state-of-the-art monolingual techniques. Based on our experiment, the performance of Persian sentiment analysis improves 22% in static embedding and 9% in dynamic embedding. Our proposed model is general and language-independent; that is, it can be used for any low-resource language, once a cross-lingual embedding is available for the source–target language pair. Moreover, by benefitting from word-aligned cross-lingual embedding, the only required data for a reliable cross-lingual embedding is a bilingual dictionary that is available between almost all languages and the English language, as a potential source language.",
     "links": {
       "paper": "https://journals.sagepub.com/doi/abs/10.1177/0165551520962781",
       "doi": "https://doi.org/10.1177/0165551520962781"
@@ -8829,7 +8829,7 @@
       "dataset"
     ],
     "url": "https://www.sciencedirect.com/science/article/pii/S2352340922003006",
-    "abstract": null,
+    "abstract": "The Facebook application is used as a resource for collecting the comments of this dataset, The dataset consists of 6756 comments to create a Medical Kurdish Dataset (MKD). The samples are comments of users, which are gathered from different posts of pages (Medical, News, Economy, Education, and Sport). Six steps as a preprocessing technique are performed on the raw dataset to clean and remove noise in the comments by replacing characters. The comments (short text) are labeled for positive class (medical comment) and negative class (non-medical comment) as text classification. The percentage ratio of the negative class is 55% while the positive class is 45%.",
     "links": {
       "paper": "https://www.sciencedirect.com/science/article/pii/S2352340922003006",
       "doi": "https://doi.org/10.1016/j.dib.2022.108089"
@@ -9263,7 +9263,7 @@
       "dataset"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/9960092/",
-    "abstract": null,
+    "abstract": "In this paper a dataset is explained which was collected for a wake word detection project which works on classifying audio data. The data are audio files in Pe",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/9960092/",
       "doi": "https://doi.org/10.1109/ICCKE57176.2022.9960092"
@@ -9377,7 +9377,7 @@
       "corpus"
     ],
     "url": "https://www.academia.edu/download/99219166/article-1-544-en.pdf",
-    "abstract": null,
+    "abstract": "Stance detection aims to identify an author's stance towards a specific topic which has become a critical component in applications such as fake news detection, claim validation, author profiling, etc.However, while the stance is easily detected by humans, machine learning models are falling short of this task.In the English language, due to having large and appropriate e datasets, relatively good accuracy has been achieved in this field, but in the Persian language, due to the lack of data, we have not made significant progress in stance detection.So, in this paper, we present a stance detection dataset that contains 3813 labeled tweets.We provide a detailed description of the newly created dataset and develop deep learning models on it.Our best model achieves a macro-average F1-score of 58%.Moreover, our dataset can facilitate research in some fields in Persian such as cross-lingual stance detection, author profiling, etc.",
     "links": {
       "paper": "https://www.academia.edu/download/99219166/article-1-544-en.pdf"
     },
@@ -10199,7 +10199,7 @@
       "dataset"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/9420569/",
-    "abstract": null,
+    "abstract": "Social media has become a playground for users to share their ideas freely. Analyzing these data has become of special interest to authorities and consulting fi",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/9420569/",
       "doi": "https://doi.org/10.1109/CSICC52343.2021.9420569"
@@ -10527,7 +10527,7 @@
       "model"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/9443026/",
-    "abstract": null,
+    "abstract": "Instagram is a popular social media that has a wide range of active users from ordinary people to artists and official users. Instagram posts are widely used by",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/9443026/",
       "doi": "https://doi.org/10.1109/ICWR51868.2021.9443026"
@@ -11348,7 +11348,7 @@
       "model"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/9303691/",
-    "abstract": null,
+    "abstract": "Persian1OCR is a difficult task because of some specific features of Persian writing style, like different styles of letters in different places of the word and",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/9303691/",
       "doi": "https://doi.org/10.1109/ICCKE50421.2020.9303691"
@@ -11613,7 +11613,7 @@
       "model"
     ],
     "url": "https://ieeexplore.ieee.org/abstract/document/9345918/",
-    "abstract": null,
+    "abstract": "This paper reports our improvement over the previous benchmark of the task of answering poetic verses' thematic similarity multiple-choice questions (MCQs). The",
     "links": {
       "paper": "https://ieeexplore.ieee.org/abstract/document/9345918/",
       "doi": "https://doi.org/10.1109/IST50524.2020.9345918"
